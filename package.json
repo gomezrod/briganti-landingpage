@@ -1,0 +1,14 @@
+{
+  "name": "briganti-landingpage",
+  "version": "1.0.0",
+  "description": "Landing page for BRIGANTI music group",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "build-frontend": "cd frontend && npm run build",
+    "build-backend": "echo 'Backend ready for deployment'"
+  },
+  "keywords": ["music", "landing-page", "react", "node"],
+  "author": "",
+  "license": "ISC"
+}
